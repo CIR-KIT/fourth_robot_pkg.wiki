@@ -4,7 +4,8 @@
 
 # 1. ソースコードの編集
 `<fourth_robot_pkg>/blob/master/fourth_robot_driver/include/iMCs01_driver/urbtc.c`の内容を編集する必要があります．  
-具体的には，[`<fourth_robot_pkg>/fourth_robot_driver/include/iMCs01_driver/urbtc.c` L25](https://github.com/CIR-KIT/fourth_robot_pkg/blob/master/fourth_robot_driver/include/iMCs01_driver/urbtc.c#L25)，  
+具体的には，  
+[`<fourth_robot_pkg>/fourth_robot_driver/include/iMCs01_driver/urbtc.c` L25](https://github.com/CIR-KIT/fourth_robot_pkg/blob/master/fourth_robot_driver/include/iMCs01_driver/urbtc.c#L25)，  
 [`<fourth_robot_pkg>/fourth_robot_driver/include/iMCs01_driver/urbtc.c` L33](https://github.com/CIR-KIT/fourth_robot_pkg/blob/master/fourth_robot_driver/include/iMCs01_driver/urbtc.c#L33)  
 の2箇所です．  
 `linux-headers-4.10.0-38-generic`の部分を，自身のPCにインストールされているバージョンに書き換えてください．  
@@ -36,3 +37,7 @@ $ source src/fourth_robot_driver/script/module.sh
 その後，`/dev`直下に`urbtc*`として認識されていれば成功です！  
 - "*"の部分には整数が入ります．大概，0か1です．  
   つまり，`urbtc0`か`urbtc1`として認識されます．
+
+# 5. `fourth_robot_driver`のパラメータ変更
+[`<fourth_robot_pkg>/fourth_robot_driver/config/iMCs01.yaml`](https://github.com/CIR-KIT/fourth_robot_pkg/blob/master/fourth_robot_driver/config/iMCs01.yaml)  
+に記載されている`port_name`の値を，4.で接続されたポート名に修正してください．
